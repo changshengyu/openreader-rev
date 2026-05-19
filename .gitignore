@@ -1,0 +1,31 @@
+# 原项目参考代码 (开发阶段上传, 发布前移除)
+# reader-original/
+
+# Claude Code
+.claude/
+
+# Go
+server/bin/
+server/tmp/
+
+# Node
+web/node_modules/
+web/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 运行时数据
+storage/
+logs/
+
+# 环境变量
+.env
+.env.local
